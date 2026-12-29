@@ -1,0 +1,499 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A77E189DC0A765CA43D7D76 /* RoutePlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F86FE5343AECB397485F60D /* RoutePlanner.swift */; };
+		0DC0E5D038798AA2472008F3 /* RoutePlannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C702E4446C5BDB53A167FE4 /* RoutePlannerTests.swift */; };
+		23941A0CDDE4C474E68300FB /* LinesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A1039E50CCDA7C2E349AA81 /* LinesView.swift */; };
+		359E8BD8133E52A44D6C37AE /* City.swift in Sources */ = {isa = PBXBuildFile; fileRef = D909666A77A31ABB64053A12 /* City.swift */; };
+		43EC588E3709355321A05F8E /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2C00FE02BDE5DA71F875E7 /* Components.swift */; };
+		4F099D43E8FF08C713C4AD8E /* PlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3659A9057D30443A8C94E1 /* PlannerView.swift */; };
+		8112D140855C6D8B20D46C52 /* FranceTransitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AA56F71F223FB4A3D866824 /* FranceTransitApp.swift */; };
+		936F863B8B9028BCC9BFDF29 /* network.json in Resources */ = {isa = PBXBuildFile; fileRef = 563E9BCC80BD78AB9DA21790 /* network.json */; };
+		CB063665C24C59D1B1D1B602 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 2F8AFB7EC095EEBDE6065B47 /* Localizable.xcstrings */; };
+		CB37EA8A2CEC48B73CE79D46 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8813F398914B004DE563DA /* AboutView.swift */; };
+		E0B09C01FB425BBF435CF1F6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 555ABCAE405CB20CFFA3EAA9 /* Assets.xcassets */; };
+		E18555CEB070B9AA10215ACA /* NetworkMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272E4ED5538F8CCD9628AE47 /* NetworkMapView.swift */; };
+		F65C99B8EAAD49317D3C9444 /* Network.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE46AB9DF0534ED3D60E6C4 /* Network.swift */; };
+		FF2CB513F9330A171CA8185D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE4A2DE9332D8B5E6FEF1EF0 /* RootView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7FB2C4D90487D7315EF47136 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6730451D5968EF2EFF0718F3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA8C94B69F04C73380C0E80B;
+			remoteInfo = FranceTransit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1D3659A9057D30443A8C94E1 /* PlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerView.swift; sourceTree = "<group>"; };
+		272E4ED5538F8CCD9628AE47 /* NetworkMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMapView.swift; sourceTree = "<group>"; };
+		2F8AFB7EC095EEBDE6065B47 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		3A1039E50CCDA7C2E349AA81 /* LinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinesView.swift; sourceTree = "<group>"; };
+		3C702E4446C5BDB53A167FE4 /* RoutePlannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePlannerTests.swift; sourceTree = "<group>"; };
+		3F86FE5343AECB397485F60D /* RoutePlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePlanner.swift; sourceTree = "<group>"; };
+		4C8813F398914B004DE563DA /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		555ABCAE405CB20CFFA3EAA9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		563E9BCC80BD78AB9DA21790 /* network.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = network.json; sourceTree = "<group>"; };
+		592D5682D939E3BCA2073871 /* FranceTransit.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FranceTransit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7AA56F71F223FB4A3D866824 /* FranceTransitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FranceTransitApp.swift; sourceTree = "<group>"; };
+		7DE46AB9DF0534ED3D60E6C4 /* Network.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Network.swift; sourceTree = "<group>"; };
+		822E48AEB233F07C760BC5BD /* FranceTransitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FranceTransitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD2C00FE02BDE5DA71F875E7 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		AE4A2DE9332D8B5E6FEF1EF0 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		D909666A77A31ABB64053A12 /* City.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = City.swift; sourceTree = "<group>"; };
+		FD79FED44A95328DE281013F /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2A40A02547487C5280DA640A = {
+			isa = PBXGroup;
+			children = (
+				2D0AF1200D11152D6EA8F41C /* Config */,
+				E207B86734513CB1A259CD87 /* FranceTransit */,
+				469148DCBE5DA1D74FA97F80 /* FranceTransitTests */,
+				F635938F9232D40853F0EA60 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2D0AF1200D11152D6EA8F41C /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				FD79FED44A95328DE281013F /* Version.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		469148DCBE5DA1D74FA97F80 /* FranceTransitTests */ = {
+			isa = PBXGroup;
+			children = (
+				3C702E4446C5BDB53A167FE4 /* RoutePlannerTests.swift */,
+			);
+			path = FranceTransitTests;
+			sourceTree = "<group>";
+		};
+		C67B6D66D7F2EA13AEC2CD76 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				4C8813F398914B004DE563DA /* AboutView.swift */,
+				AD2C00FE02BDE5DA71F875E7 /* Components.swift */,
+				3A1039E50CCDA7C2E349AA81 /* LinesView.swift */,
+				272E4ED5538F8CCD9628AE47 /* NetworkMapView.swift */,
+				1D3659A9057D30443A8C94E1 /* PlannerView.swift */,
+				AE4A2DE9332D8B5E6FEF1EF0 /* RootView.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		CBC7B92DF794EFD05D3791E4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				555ABCAE405CB20CFFA3EAA9 /* Assets.xcassets */,
+				2F8AFB7EC095EEBDE6065B47 /* Localizable.xcstrings */,
+				563E9BCC80BD78AB9DA21790 /* network.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CEE08B42934A883DB13C7A8C /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				D909666A77A31ABB64053A12 /* City.swift */,
+				7DE46AB9DF0534ED3D60E6C4 /* Network.swift */,
+				3F86FE5343AECB397485F60D /* RoutePlanner.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		E207B86734513CB1A259CD87 /* FranceTransit */ = {
+			isa = PBXGroup;
+			children = (
+				7AA56F71F223FB4A3D866824 /* FranceTransitApp.swift */,
+				CEE08B42934A883DB13C7A8C /* Data */,
+				C67B6D66D7F2EA13AEC2CD76 /* Features */,
+				CBC7B92DF794EFD05D3791E4 /* Resources */,
+			);
+			path = FranceTransit;
+			sourceTree = "<group>";
+		};
+		F635938F9232D40853F0EA60 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				592D5682D939E3BCA2073871 /* FranceTransit.app */,
+				822E48AEB233F07C760BC5BD /* FranceTransitTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA8C94B69F04C73380C0E80B /* FranceTransit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 95048AD0687FBDA7B418C118 /* Build configuration list for PBXNativeTarget "FranceTransit" */;
+			buildPhases = (
+				D5EE4BE6C2F347DF0C7DE294 /* Sources */,
+				86EC0AE980B8670DC3CE4362 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FranceTransit;
+			packageProductDependencies = (
+			);
+			productName = FranceTransit;
+			productReference = 592D5682D939E3BCA2073871 /* FranceTransit.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B2EECA730ABA342E3D2BB131 /* FranceTransitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BFE810AEB6D1774541CBC037 /* Build configuration list for PBXNativeTarget "FranceTransitTests" */;
+			buildPhases = (
+				193C6FDDEDE01175931484F0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3D2077D9B7E8B94813DD803B /* PBXTargetDependency */,
+			);
+			name = FranceTransitTests;
+			packageProductDependencies = (
+			);
+			productName = FranceTransitTests;
+			productReference = 822E48AEB233F07C760BC5BD /* FranceTransitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6730451D5968EF2EFF0718F3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AA8C94B69F04C73380C0E80B = {
+						DevelopmentTeam = QGAQ3AY3R3;
+						ProvisioningStyle = Automatic;
+					};
+					B2EECA730ABA342E3D2BB131 = {
+						DevelopmentTeam = QGAQ3AY3R3;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9C29064245B1B3D2FF391CF3 /* Build configuration list for PBXProject "FranceTransit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ko,
+			);
+			mainGroup = 2A40A02547487C5280DA640A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F635938F9232D40853F0EA60 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA8C94B69F04C73380C0E80B /* FranceTransit */,
+				B2EECA730ABA342E3D2BB131 /* FranceTransitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		86EC0AE980B8670DC3CE4362 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0B09C01FB425BBF435CF1F6 /* Assets.xcassets in Resources */,
+				CB063665C24C59D1B1D1B602 /* Localizable.xcstrings in Resources */,
+				936F863B8B9028BCC9BFDF29 /* network.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		193C6FDDEDE01175931484F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0DC0E5D038798AA2472008F3 /* RoutePlannerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5EE4BE6C2F347DF0C7DE294 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB37EA8A2CEC48B73CE79D46 /* AboutView.swift in Sources */,
+				359E8BD8133E52A44D6C37AE /* City.swift in Sources */,
+				43EC588E3709355321A05F8E /* Components.swift in Sources */,
+				8112D140855C6D8B20D46C52 /* FranceTransitApp.swift in Sources */,
+				23941A0CDDE4C474E68300FB /* LinesView.swift in Sources */,
+				F65C99B8EAAD49317D3C9444 /* Network.swift in Sources */,
+				E18555CEB070B9AA10215ACA /* NetworkMapView.swift in Sources */,
+				4F099D43E8FF08C713C4AD8E /* PlannerView.swift in Sources */,
+				FF2CB513F9330A171CA8185D /* RootView.swift in Sources */,
+				0A77E189DC0A765CA43D7D76 /* RoutePlanner.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3D2077D9B7E8B94813DD803B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA8C94B69F04C73380C0E80B /* FranceTransit */;
+			targetProxy = 7FB2C4D90487D7315EF47136 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1C368680759BCBBC0D79FB84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.francetransit.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FranceTransit.app/FranceTransit";
+			};
+			name = Debug;
+		};
+		50C81E1B3D831106BCD1135E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.francetransit.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FranceTransit.app/FranceTransit";
+			};
+			name = Release;
+		};
+		575DDEAD63133FFE1B4A9BB9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B0798A0ADFBA045A76917C78 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FD79FED44A95328DE281013F /* Version.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "프랑스길찾기";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.francetransit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BE28CB086C8D7335AD1286C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DC2B45E2C6A424AE6DC460B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FD79FED44A95328DE281013F /* Version.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "프랑스길찾기";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.francetransit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		95048AD0687FBDA7B418C118 /* Build configuration list for PBXNativeTarget "FranceTransit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC2B45E2C6A424AE6DC460B7 /* Debug */,
+				B0798A0ADFBA045A76917C78 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9C29064245B1B3D2FF391CF3 /* Build configuration list for PBXProject "FranceTransit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE28CB086C8D7335AD1286C9 /* Debug */,
+				575DDEAD63133FFE1B4A9BB9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BFE810AEB6D1774541CBC037 /* Build configuration list for PBXNativeTarget "FranceTransitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C368680759BCBBC0D79FB84 /* Debug */,
+				50C81E1B3D831106BCD1135E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6730451D5968EF2EFF0718F3 /* Project object */;
+}
