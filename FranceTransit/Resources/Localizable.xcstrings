@@ -114,22 +114,6 @@
         }
       }
     },
-    "역 이름" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Station name"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "역 이름"
-          }
-        }
-      }
-    },
     "닫기" : {
       "localizations" : {
         "en" : {
@@ -780,6 +764,518 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "길 찾기"
+          }
+        }
+      }
+    },
+    "공항과 가 볼 곳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Airports and sights"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "공항과 가 볼 곳"
+          }
+        }
+      }
+    },
+    "모든 역" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All stations"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 역"
+          }
+        }
+      }
+    },
+    "역이나 가 볼 곳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Station or sight"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "역이나 가 볼 곳"
+          }
+        }
+      }
+    },
+    "처음 타는 사람 안내" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "First-time rider guide"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "처음 타는 사람 안내"
+          }
+        }
+      }
+    },
+    "파리 지하철 처음 타기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your first Métro ride"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파리 지하철 처음 타기"
+          }
+        }
+      }
+    },
+    "샤를 드골 공항 1, 3 터미널" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charles de Gaulle Airport Terminals 1 and 3"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "샤를 드골 공항 1, 3 터미널"
+          }
+        }
+      }
+    },
+    "샤를 드골 공항 2 터미널" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charles de Gaulle Airport Terminal 2"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "샤를 드골 공항 2 터미널"
+          }
+        }
+      }
+    },
+    "오를리 공항" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orly Airport"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오를리 공항"
+          }
+        }
+      }
+    },
+    "유로스타 타는 곳 (파리 북역)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eurostar (Gare du Nord)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "유로스타 타는 곳 (파리 북역)"
+          }
+        }
+      }
+    },
+    "에펠탑" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eiffel Tower"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에펠탑"
+          }
+        }
+      }
+    },
+    "에펠탑이 잘 보이는 곳 (트로카데로)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eiffel Tower view (Trocadéro)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에펠탑이 잘 보이는 곳 (트로카데로)"
+          }
+        }
+      }
+    },
+    "루브르 박물관" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Louvre Museum"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "루브르 박물관"
+          }
+        }
+      }
+    },
+    "개선문, 샹젤리제" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arc de Triomphe and the Champs-Élysées"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개선문, 샹젤리제"
+          }
+        }
+      }
+    },
+    "노트르담 대성당" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notre-Dame Cathedral"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노트르담 대성당"
+          }
+        }
+      }
+    },
+    "몽마르트르, 사크레쾨르 성당" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Montmartre and Sacré-Cœur"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "몽마르트르, 사크레쾨르 성당"
+          }
+        }
+      }
+    },
+    "오페라 가르니에" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palais Garnier opera house"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오페라 가르니에"
+          }
+        }
+      }
+    },
+    "베르사유 궁전" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palace of Versailles"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "베르사유 궁전"
+          }
+        }
+      }
+    },
+    "디즈니랜드 파리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disneyland Paris"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "디즈니랜드 파리"
+          }
+        }
+      }
+    },
+    "표는 역의 기계나 휴대폰으로 사요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buy tickets at a machine or on your phone"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "표는 역의 기계나 휴대폰으로 사요"
+          }
+        }
+      }
+    },
+    "종이 표 대신 Navigo Easy 카드나 휴대폰에 표를 담아 씁니다. 개찰구의 보라색 판에 대면 들어갑니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tickets are loaded onto a Navigo Easy card or your phone instead of paper. Touch it on the purple reader at the gate."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "종이 표 대신 Navigo Easy 카드나 휴대폰에 표를 담아 씁니다. 개찰구의 보라색 판에 대면 들어갑니다."
+          }
+        }
+      }
+    },
+    "표는 나갈 때까지 가지고 있어요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep your ticket until you leave"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "표는 나갈 때까지 가지고 있어요"
+          }
+        }
+      }
+    },
+    "안에서도 검표원이 표를 확인합니다. RER 은 나갈 때 개찰구에서 한 번 더 찍어야 합니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inspectors check tickets inside the network. On the RER you touch again at the exit gates."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안에서도 검표원이 표를 확인합니다. RER 은 나갈 때 개찰구에서 한 번 더 찍어야 합니다."
+          }
+        }
+      }
+    },
+    "Direction 뒤의 이름이 가는 방향이에요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direction is followed by the end of the line"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direction 뒤의 이름이 가는 방향이에요"
+          }
+        }
+      }
+    },
+    "파리는 방향을 노선의 종점 이름으로 적습니다. 이 앱이 알려 주는 행선지와 같은 Direction 을 따라가세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paris signs give the direction as the name of the last station. Follow the Direction that matches the destination this app gives you."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파리는 방향을 노선의 종점 이름으로 적습니다. 이 앱이 알려 주는 행선지와 같은 Direction 을 따라가세요."
+          }
+        }
+      }
+    },
+    "문을 직접 여는 열차가 있어요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Some doors you open yourself"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "문을 직접 여는 열차가 있어요"
+          }
+        }
+      }
+    },
+    "오래된 열차는 손잡이를 올리거나 단추를 눌러야 문이 열립니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On older trains you lift the handle or press the button to open the door."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오래된 열차는 손잡이를 올리거나 단추를 눌러야 문이 열립니다."
+          }
+        }
+      }
+    },
+    "RER 은 서는 역을 화면에서 확인해요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check the screen for RER stops"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RER 은 서는 역을 화면에서 확인해요"
+          }
+        }
+      }
+    },
+    "같은 승강장에 서는 역이 다른 열차가 옵니다. 승강장 화면에 내릴 역이 켜져 있는지 보세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trains that stop at different stations share one platform. Check that your stop is lit on the platform screen."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "같은 승강장에 서는 역이 다른 열차가 옵니다. 승강장 화면에 내릴 역이 켜져 있는지 보세요."
+          }
+        }
+      }
+    },
+    "Sortie 는 나가는 곳이에요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sortie means exit"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sortie 는 나가는 곳이에요"
+          }
+        }
+      }
+    },
+    "Correspondance 는 갈아타는 곳입니다. 노선 번호와 색을 따라가세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Correspondance means a connection to another line. Follow the number and colour of your line."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Correspondance 는 갈아타는 곳입니다. 노선 번호와 색을 따라가세요."
+          }
+        }
+      }
+    },
+    "공항은 표가 따로예요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Airports need their own ticket"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "공항은 표가 따로예요"
+          }
+        }
+      }
+    },
+    "샤를 드골 공항과 오를리 공항을 오갈 때는 공항용 표가 필요합니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You need an airport ticket for trips to or from Charles de Gaulle and Orly."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "샤를 드골 공항과 오를리 공항을 오갈 때는 공항용 표가 필요합니다."
           }
         }
       }

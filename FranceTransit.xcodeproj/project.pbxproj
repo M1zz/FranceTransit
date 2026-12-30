@@ -22,6 +22,7 @@
 		B7DFEE9A7F8ABFA85D1BA5F2 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1773A2245AFF91CAF7D55D3B /* AppShortcuts.xcstrings */; };
 		CB063665C24C59D1B1D1B602 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 2F8AFB7EC095EEBDE6065B47 /* Localizable.xcstrings */; };
 		CB37EA8A2CEC48B73CE79D46 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8813F398914B004DE563DA /* AboutView.swift */; };
+		DD74874F617A695B2F034B7C /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6329CB53EABA83D60D9255FB /* GuideView.swift */; };
 		E0B09C01FB425BBF435CF1F6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 555ABCAE405CB20CFFA3EAA9 /* Assets.xcassets */; };
 		E18555CEB070B9AA10215ACA /* NetworkMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272E4ED5538F8CCD9628AE47 /* NetworkMapView.swift */; };
 		F65C99B8EAAD49317D3C9444 /* Network.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE46AB9DF0534ED3D60E6C4 /* Network.swift */; };
@@ -55,6 +56,7 @@
 		555ABCAE405CB20CFFA3EAA9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		563E9BCC80BD78AB9DA21790 /* network.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = network.json; sourceTree = "<group>"; };
 		592D5682D939E3BCA2073871 /* FranceTransit.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FranceTransit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6329CB53EABA83D60D9255FB /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
 		7DE46AB9DF0534ED3D60E6C4 /* Network.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Network.swift; sourceTree = "<group>"; };
 		81E99A70E1AF1FDBC523A66F /* FranceTransitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FranceTransitApp.swift; sourceTree = "<group>"; };
 		822E48AEB233F07C760BC5BD /* FranceTransitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FranceTransitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -118,6 +120,7 @@
 			children = (
 				4C8813F398914B004DE563DA /* AboutView.swift */,
 				AD2C00FE02BDE5DA71F875E7 /* Components.swift */,
+				6329CB53EABA83D60D9255FB /* GuideView.swift */,
 				3A1039E50CCDA7C2E349AA81 /* LinesView.swift */,
 				272E4ED5538F8CCD9628AE47 /* NetworkMapView.swift */,
 				1D3659A9057D30443A8C94E1 /* PlannerView.swift */,
@@ -288,6 +291,7 @@
 				43EC588E3709355321A05F8E /* Components.swift in Sources */,
 				FF3219CB8831D0868C2FA949 /* FranceTransitApp.swift in Sources */,
 				603C473A644929823C87F4B0 /* FranceTransitSpec.swift in Sources */,
+				DD74874F617A695B2F034B7C /* GuideView.swift in Sources */,
 				23941A0CDDE4C474E68300FB /* LinesView.swift in Sources */,
 				F65C99B8EAAD49317D3C9444 /* Network.swift in Sources */,
 				E18555CEB070B9AA10215ACA /* NetworkMapView.swift in Sources */,
