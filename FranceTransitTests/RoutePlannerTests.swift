@@ -53,6 +53,25 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertGreaterThan(found, sample.count)
     }
 
+    /// 실제 전광판 사진에서 읽은 행선지로 (위키미디어 공용):
+    /// File:Paris_Metro_-_Ligne_1_-_Palais_Royal_-_SIEL.jpg "Château de Vincennes",
+    /// File:Metro_de_Paris_-_Ligne_13_-_Miromesnil_-_SIEL.jpg "Saint-Denis", "Asnières Gennevilliers"
+    func testRealBoardDestinations() throws {
+        let one = try ride("palaisroyalmuseedulouvre", "chateaudevincennes", line: "1")
+        XCTAssertEqual(one.towards, ["Château de Vincennes"])
+        XCTAssertTrue(one.takes(sign: "Château de Vincennes"))
+        XCTAssertFalse(one.takes(sign: "La Défense - Grande Arche"))
+        // 13호선은 북쪽에서 둘로 갈린다: Miromesnil 에서 Saint-Denis 로 가려면 그 갈래 열차만
+        let north = try ride("miromesnil", "saintdenisuniversite", line: "13")
+        XCTAssertEqual(north.towards, ["Saint-Denis - Université"])
+        XCTAssertFalse(north.takes(sign: "Asnières-Gennevilliers-Les Courtilles"))
+    }
+    /// 이 노선을 한 번 타고 가는 구간.
+    private func ride(_ from: String, _ to: String, line: String) throws -> Ride {
+        let a = try XCTUnwrap(network.station(from)), b = try XCTUnwrap(network.station(to))
+        return try XCTUnwrap(planner.ride(on: line, from: a, to: b))
+    }
+
     /// 탄 구간이 그 노선의 한 갈래 위에 순서대로 놓여 있는가.
     private func runs(_ ride: Ride) -> Bool {
         let ids = ride.stops.map(\.id)
