@@ -18,7 +18,7 @@ enum City {
         Fear(symbol: "airplane", text: "시내와 공항은 표가 달라요"),
     ]
     /// 자료를 쓰는 조건으로 보여야 하는 출처 표시.
-    static let credit = "© OpenStreetMap contributors (ODbL)."
+    static let credit = "Map data from OpenStreetMap, © OpenStreetMap contributors, available under the Open Database License (openstreetmap.org/copyright)."
     static let region = MKCoordinateRegion(
         center: CLLocationCoordinate2D(latitude: 48.8566, longitude: 2.3522),
         span: MKCoordinateSpan(latitudeDelta: 0.16, longitudeDelta: 0.16))

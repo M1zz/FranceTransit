@@ -28,7 +28,7 @@
 - 길찾기: 출발 · 도착역을 고르면 가장 빠른 길과 덜 갈아타는 길. 구간마다 타도 되는 열차의 행선지를 말한다
 - 노선: 노선마다 행선지 갈래를 골라 그 열차가 서는 역을 본다
 - 지도: 실제 자리에 그은 노선도. 노선을 누르면 그 노선의 역이 보인다
-- 정보: 자료 출처
+- 정보: 앞으로 만들 기능, 의견 보내기, 자료 출처
 
 시간은 역 사이 거리로 어림한 값이다. 요금, 카메라 확인, 실시간 운행은 아직 없다.
 
@@ -37,3 +37,9 @@
 `FranceTransit/Resources/network.json`. 출처: OpenStreetMap (ODbL). 메트로와 RER. 이름이 다른 환승역 묶음은 손으로 적었다: 확인 필요.
 다시 만들기: `python3 scripts/make_network.py <받은 자료 폴더>` (스크립트 머리말에 받는 법이 있다).
 화면 코드(`Data/` · `Features/`)는 세 나라 앱이 같고 `Data/City.swift` 만 다르다.
+
+## 자료 이용 조건
+
+- `FranceTransit/Resources/network.json` 은 OpenStreetMap 자료에서 뽑은 것입니다. © OpenStreetMap contributors.
+- 이 파일은 [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 으로 제공합니다. 고쳐서 나누어 줄 때도 같은 조건을 따라 주세요. 자세한 것은 https://www.openstreetmap.org/copyright
+- 앱과 소개 페이지에 OpenStreetMap 출처를 보입니다.
