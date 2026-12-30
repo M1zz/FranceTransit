@@ -14,6 +14,8 @@ body {
   font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
   word-break: keep-all;
 }
+/* 일본어 · 중국어는 띄어쓰기가 없어 keep-all 이면 줄이 넘친다 */
+body:lang(ja), body:lang(zh) { word-break: normal; line-break: strict; }
 .container { max-width: 760px; margin: 0 auto; padding: 0 16px 48px; }
 a { color: var(--indigo); }
 header.site { display: flex; align-items: center; gap: 14px; padding: 28px 0 12px; }

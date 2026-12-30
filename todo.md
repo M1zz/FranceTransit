@@ -14,3 +14,5 @@
 - [ ] 전광판이 줄여 쓰는 이름 별명 자료 (파리: "Montreuil" = Mairie de Montreuil, "Asnières Gennevilliers" = Les Courtilles. 뉴욕: 출퇴근 시간에만 가는 행선지 "A Rockaway Park" 는 자료에 없다)
 - [x] 첫 출시 준비: 스토어 문구, 릴리즈 노트, 지원 · 개인정보 페이지, 핵심 기능 시험
 - [ ] 첫 출시: App Store Connect 앱 기록, 연령 등급 · 개인정보 라벨 신고(사람), 심사 제출
+- [x] 2026.53.2 스토어 준비: 여섯 언어(ja, zh-Hans, zh-Hant, es-ES, fr-FR, de-DE) 스토어 문구, 릴리즈 노트, 소개 · 지원 · 개인정보 페이지, 스크린샷 문구
+- [ ] 여섯 언어 원본 화면 찍기(docs/screenshots/raw/<스토어 로케일>/) → make_marketing_screenshots.py, make_creative_assets.py 돌리기

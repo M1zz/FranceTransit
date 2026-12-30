@@ -29,10 +29,22 @@ SPEC = {
 
 # 문구: 헤더는 한 가지 약속(소개 페이지 첫 문장과 같은 말), 검색 결과는 스크린샷 1장과 같은 이야기.
 #   header: [눈썹글, 헤드라인] · search: [눈썹글, 헤드라인, 보조 한 줄]. 눈썹글은 검색창에 칠 말.
-LOCALES = ["ko", "en"]
+LOCALES = ["ko", "en", "ja", "zh-Hans", "zh-Hant", "es", "fr", "de"]
 COPY = {'ko': {'header': ('파리 지하철 여행', '어느 방면을 타야 할까요?'), 'search': ('파리 지하철 길찾기', '표지판의 행선지<br>그대로', '타야 하는 방면을 프랑스어 그대로 보여 줘요')},
  'en': {'header': ('Paris by metro', 'Which direction is yours?'),
-        'search': ('Paris metro route finder', 'Match the sign<br>in the station', 'See the exact direction to look for')}}
+        'search': ('Paris metro route finder', 'Match the sign<br>in the station', 'See the exact direction to look for')},
+ 'ja': {'header': ('パリの地下鉄で旅する', 'どの方面に乗ればいい？'),
+        'search': ('パリ地下鉄の乗り方', '案内表示の<br>行き先のまま', '乗る方面をフランス語のまま表示します')},
+ 'zh-Hans': {'header': ('坐地铁游巴黎', '该坐哪个方向？'),
+             'search': ('巴黎地铁路线查询', '和站牌上的<br>终点站一样', '用法语原文显示该坐的方向')},
+ 'zh-Hant': {'header': ('搭地鐵遊巴黎', '該搭哪個方向？'),
+             'search': ('巴黎地鐵路線查詢', '和指標上的<br>終點站一樣', '用法文原文顯示該搭的方向')},
+ 'es': {'header': ('París en metro', '¿Qué dirección tomar?'),
+           'search': ('Rutas del metro de París', 'Igual que<br>el cartel', 'Verás la dirección exacta que buscar')},
+ 'fr': {'header': ('Paris en métro', 'Quelle direction ?'),
+           'search': ('Itinéraires métro Paris', 'Comme sur<br>le panneau', 'La direction exacte à repérer')},
+ 'de': {'header': ('Paris mit der Metro', 'Welche Richtung?'),
+           'search': ('Metro-Route in Paris', 'Wie auf<br>dem Schild', 'Die genaue Richtung, die dort steht')}}
 
 
 def copy(lang, kind):
@@ -157,7 +169,7 @@ def header_html(lang):
 
 
 def html_lang(lang):
-    return "en" if lang in ("en-US", "en-GB") else lang
+    return lang if lang.startswith("zh") else lang.split("-")[0]   # es-ES → es, zh-Hans 는 그대로
 
 
 def chrome(args, log, done, timeout=300):
