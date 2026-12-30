@@ -73,6 +73,32 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertGreaterThan(found, sample.count)
     }
 
+    /// 고른 역에 서는 노선으로 갈 수 있으면 그 역에서 타고, 옆 역에서 타거나 내리면 걷는다고 말한다.
+    func testChosenStationsAreKeptOrExplained() throws {
+        let eiffel = try XCTUnwrap(network.station("birhakeim")), louvre = try XCTUnwrap(network.station("palaisroyalmuseedulouvre"))
+        let direct = try XCTUnwrap(planner.routes(from: eiffel, to: louvre).first)
+        XCTAssertNil(direct.walkToBoard)
+        XCTAssertFalse(direct.walksAtEnd)
+        for from in network.stations where from.group != louvre.group && network.stations.contains(where: { $0 != from && $0.group == from.group }) {
+            for (a, b) in [(from, louvre), (louvre, from)] {
+                for route in planner.routes(from: a, to: b) {
+                    XCTAssertEqual(route.from, a)
+                    XCTAssertEqual(route.to, b)
+                    XCTAssertEqual(route.walkToBoard == nil, route.rides[0].boarding == a, a.name)
+                    XCTAssertEqual(route.walksAtEnd, route.rides[route.rides.count - 1].alighting != b, b.name)
+                }
+            }
+        }
+    }
+
+    /// 10호선 서쪽 고리는 한 방향으로만 돈다: Mirabeau 에서 불로뉴 쪽으로 바로 갈 수 없다.
+    func testLoopRunsOneWay() throws {
+        let mirabeau = try XCTUnwrap(network.stations.first { $0.name == "Mirabeau" })
+        let boulogne = try XCTUnwrap(network.stations.first { $0.name == "Boulogne - Pont de Saint-Cloud" })
+        XCTAssertNil(planner.ride(on: "10", from: mirabeau, to: boulogne))
+        XCTAssertNotNil(planner.ride(on: "10", from: boulogne, to: mirabeau))
+    }
+
     /// 실제 전광판 사진에서 읽은 행선지로 (위키미디어 공용):
     /// File:Paris_Metro_-_Ligne_1_-_Palais_Royal_-_SIEL.jpg "Château de Vincennes",
     /// File:Metro_de_Paris_-_Ligne_13_-_Miromesnil_-_SIEL.jpg "Saint-Denis", "Asnières Gennevilliers"
@@ -96,7 +122,7 @@ final class RoutePlannerTests: XCTestCase {
     private func runs(_ ride: Ride) -> Bool {
         let ids = ride.stops.map(\.id)
         return ride.line.patterns.contains { pattern in
-            [pattern.stops, pattern.stops.reversed()].contains { stops in
+            (ride.line.isOneWay(pattern) ? [pattern.stops] : [pattern.stops, pattern.stops.reversed()]).contains { stops in
                 guard let start = stops.firstIndex(of: ids[0]), start + ids.count <= stops.count else { return false }
                 return Array(stops[start..<start + ids.count]) == ids
             }
