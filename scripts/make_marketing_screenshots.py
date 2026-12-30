@@ -21,7 +21,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "docs" / "screenshots" / "raw"
 OUT = ROOT / "docs" / "screenshots" / "marketing"
 W, H = 1242, 2688
-LOCALES = ["ko", "en"]
+LOCALES = ["ko", "en", "ja", "zh-Hans", "zh-Hant", "es", "fr", "de"]
 
 # (파일 이름, 원본 화면, 배치): 순서가 스토어 순서이고 shots[] 순서와 같다
 SLIDES = [
@@ -39,7 +39,31 @@ SHOTS = {'ko': [('어느 방면을 타야 할까요?', '출발역과 도착역�
  'en': [('Which direction is yours?', 'Pick two stations and see the way'),
         ('Match the sign', 'See the exact last-stop name to look for, like La Défense'),
         ('Every line, every branch', '16 metro lines and 5 RER lines'),
-        ('All stations on one map', '555 Paris stations in their line colours')]}
+        ('All stations on one map', '555 Paris stations in their line colours')],
+ 'ja': [('どの方面に乗ればいい？', '出発駅と到着駅を選ぶだけでルートがわかります'),
+        ('案内表示の行き先のまま', 'La Défense のように、乗る方面をそのまま表示'),
+        ('路線ごとの行き先がわかる', 'メトロ16路線と RER 5路線'),
+        ('地図で駅をひと目で', '路線カラーのまま、パリの555駅')],
+ 'zh-Hans': [('该坐哪个方向？', '选好出发站和到达站，就知道怎么走'),
+             ('和站牌上的终点站一样', '像 La Défense 这样，原样显示该坐的方向'),
+             ('每条线开往哪里', '16 条地铁线和 5 条 RER 线'),
+             ('地图上一眼看到车站', '按线路颜色显示巴黎 555 个车站')],
+ 'zh-Hant': [('該搭哪個方向？', '選好出發站和抵達站，就知道怎麼走'),
+             ('和指標上的終點站一樣', '像 La Défense 這樣，原樣顯示該搭的方向'),
+             ('每條線開往哪裡', '16 條地鐵線和 5 條 RER 線'),
+             ('地圖上一眼看到車站', '依路線顏色顯示巴黎 555 個車站')],
+ 'es': [('¿Qué dirección tomar?', 'Elige dos estaciones y verás el camino'),
+           ('Igual que el cartel', 'Verás el destino exacto que buscar, como La Défense'),
+           ('Cada línea, cada ramal', '16 líneas de metro y 5 de RER'),
+           ('Todas las estaciones', '555 estaciones de París con el color de su línea')],
+ 'fr': [('Quelle direction ?', 'Choisissez deux stations, l’app vous guide'),
+           ('Comme sur le panneau', 'Le terminus à repérer, par exemple La Défense'),
+           ('Chaque ligne en détail', '16 lignes de métro et 5 lignes de RER'),
+           ('Toutes les stations', '555 stations parisiennes aux couleurs des lignes')],
+ 'de': [('Welche Richtung?', 'Zwei Stationen wählen und den Weg sehen'),
+           ('Wie auf dem Schild', 'Du siehst genau das Ziel, das dort steht, etwa La Défense'),
+           ('Jede Linie, jeder Ast', '16 Metrolinien und 5 RER-Linien'),
+           ('Alle Stationen', '555 Pariser Stationen in ihren Linienfarben')]}
 
 BASE_CSS = f"""
 * {{ margin:0; padding:0; box-sizing:border-box; }}
@@ -120,7 +144,7 @@ document.fonts.ready.then(() => {
 def page(loc, headline, sub, raw, layout):
     glow = ('<div class="glow" style="left:120px;top:1100px;width:1000px;height:1200px;'
             'background:rgba(0,84,163,.14)"></div>') if layout in ("hero", "tilt") else ""
-    lang = "en" if loc in ("en-US", "en-GB") else loc
+    lang = loc if loc.startswith("zh") else loc.split("-")[0]   # es-ES → es, zh-Hans 는 그대로
     return (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>{BASE_CSS}{LAYOUTS[layout]}'
             f'</style></head><body>{glow}'
             f'<div class="text"><div class="bar"></div><div class="headline">{headline}</div>'
