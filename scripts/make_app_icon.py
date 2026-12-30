@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """앱 아이콘: 길찾기 시리즈와 같은 열차 정면. 색과 앞 유리창만 이 나라 것.
-파랑 바탕(#0055A4). 유리창은 파랑 · 하양 · 빨강 세로 띠: 삼색기를 떠올리게
+파랑 바탕(#0055A4). 유리창은 하늘빛에 산 둘, 머리 위 표시판만 파랑 · 하양 · 빨강: 삼색기를 떠올리게만
 
   python3 scripts/make_app_icon.py
 
@@ -16,7 +16,7 @@ S = 4
 N = 1024 * S
 TOP = (30, 118, 214)
 BOTTOM = (0, 85, 164)
-LAMP = (0, 50, 104)
+LAMP = (0, 85, 164)
 SIGN = (239, 65, 53)
 WHITE = (255, 255, 255)
 # 앞 유리창
@@ -29,11 +29,10 @@ def s(*v):
 
 def flag(d):
     """유리창 안 그림. 좌표는 유리창 왼쪽 위가 (0, 0), 크기 WW x WH."""
-    # 세로 삼색
-    for i, color in enumerate(((0, 85, 164), WHITE, (239, 65, 53))):
-        d.rectangle(s(WW * i / 3, 0, WW * (i + 1) / 3, WH), fill=color)
-    # 흰 띠가 흰 차체에 묻히지 않게 유리창 테두리
-    d.rounded_rectangle([0, 0, WW * S - 1, WH * S - 1], radius=48 * S, outline=(0, 50, 104), width=6 * S)
+    # 하늘빛 유리창 너머로 산 둘
+    d.rectangle(s(0, 0, WW, WH), fill=(150, 200, 250))
+    d.polygon(s(0, WH, WW * 0.45, WH * 0.35, WW * 0.62, WH), fill=(110, 175, 240))
+    d.polygon(s(WW * 0.40, WH, WW * 0.75, WH * 0.50, WW, WH), fill=(125, 185, 245))
 
 
 def main():
@@ -43,7 +42,9 @@ def main():
         t = y / (N - 1)
         d.line([(0, y), (N, y)], fill=tuple(round(a + (b - a) * t) for a, b in zip(TOP, BOTTOM)))
     d.rounded_rectangle(s(272, 176, 752, 760), radius=120 * S, fill=WHITE)
-    d.rounded_rectangle(s(402, 222, 622, 262), radius=20 * S, fill=SIGN)
+    # 표시판만 삼색: 파랑, 하양(차체와 구분되게 옅은 회색), 빨강
+    for i, color in enumerate(((0, 85, 164), (226, 230, 240), (239, 65, 53))):
+        d.rounded_rectangle(s(402 + i * 76, 222, 470 + i * 76, 262), radius=14 * S, fill=color)
     window = Image.new("RGB", (WW * S, WH * S))
     flag(ImageDraw.Draw(window))
     mask = Image.new("L", window.size, 0)
